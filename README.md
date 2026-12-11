@@ -1,4 +1,3 @@
-# FlowNEST
 # FlowNEST Windows 桌面原型
 
 用 VS Code 打开本文件夹。在终端运行 `npm install`，然后运行 `npm run desktop`；也可以双击 `Start-FlowNEST-Desktop.cmd`。关闭主窗口后，程序仍留在系统托盘；单击托盘图标重新打开，右键选择退出。
